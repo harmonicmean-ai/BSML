@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bsml"
+version = "0.1.0"
+description = "BSML: A CFML-to-Python transpiler for ColdFusion web applications"
+requires-python = ">=3.11"
+dependencies = [
+    "flask>=3.0",
+    "sqlalchemy>=2.0",
+]
+
+[project.optional-dependencies]
+http = [
+    "requests>=2.28",
+]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "requests>=2.28",
+]
+
+[project.scripts]
+bsml = "bsml.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bsml*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

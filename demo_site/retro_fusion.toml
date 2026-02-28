@@ -1,0 +1,16 @@
+[app]
+name = "BSML Demo Site"
+
+[server]
+host = "127.0.0.1"
+port = 5000
+debug = true
+
+[datasources.demodb]
+connection_string = "sqlite:///demo_site/data/demo.db"
+
+[session]
+timeout = 1800
+
+[files]
+sandbox_root = "demo_site/data"
