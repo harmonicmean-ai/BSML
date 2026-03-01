@@ -2,7 +2,7 @@
 
 The name's not what you think… it's **Ben S's Markup Language**. Ben loves ColdFusion.
 
-This is a transpiler from CFML 5 to an equally dynamic Flask site.
+This is a (mostly)-just-for-fun transpiler from CFML 5 to Flask. Write CFML, get… something reasonably modern.
 
 ## Requirements
 
